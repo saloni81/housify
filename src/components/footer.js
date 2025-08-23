@@ -68,12 +68,12 @@ export default function Footer(){
         
                                     <div className="d-flex mt-4">
                                         <FiMail className="fea icon-sm text-primary mt-1 me-3"/>
-                                        <Link to="mailto:shivamoffcial10@gmail.com" className="text-foot">shivamoffcial10@gmail.com</Link>
+                                        <Link to="mailto:Salonshrivastava468@gmail.com" className="text-foot">Salonshrivastava468@gmail.com</Link>
                                     </div>
                                     
                                     <div className="d-flex mt-4">
                                         <FiPhone className="fea icon-sm text-primary mt-1 me-3"/>
-                                        <Link to="tel:+918115902234" className="text-foot">+91 8115902234</Link>
+                                        <Link to="tel:+919341463552" className="text-foot">+91 9341463552 </Link>
                                     </div>
                                 </div>
                             </div>
@@ -87,7 +87,7 @@ export default function Footer(){
                     <div className="row">
                         <div className="col">
                             <div className="text-center">
-                                <p className="mb-0">© {new Date().getFullYear()} Shivay Property. Design & Develop with <i className="mdi mdi-heart text-danger"></i> by <Link to="https://shreethemes.in/" target="_blank" className="text-reset">Priyanshu</Link>.</p>
+                                <p className="mb-0">© {new Date().getFullYear()} Shivay Property. Design & Develop with <i className="mdi mdi-heart text-danger"></i> by <Link to="https://shreethemes.in/" target="_blank" className="text-reset">Saloni</Link>.</p>
                             </div>
                         </div>
                     </div>
